@@ -1,0 +1,14 @@
+displayName: Forwarded-Tls-Client-Cert-Info Header Rewriter
+type: middleware
+iconPath: .assets/icon.png
+
+import: github.com/RIT-ITS/traefik-client-cert-header-rewrite-middleware
+
+summary: 'Parses the source header and adds legacy headers depending on the certificate info contained in the source header.'
+
+testData:
+  enabled: true
+  sourceHeader: X-Forwarded-Tls-Client-Cert-Info
+  transformations: 
+    HTTP_SSL_CLIENT_SUBJECT_DN: Subject
+  
